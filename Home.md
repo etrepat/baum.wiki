@@ -1,3 +1,5 @@
+# Welcome to the Baum Wiki!
+
 This is the home of additional information about Baum including "how-to" articles, example applications, and answers to the most frequently asked questions.
 
 ## Getting started
