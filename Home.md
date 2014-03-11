@@ -8,4 +8,4 @@ The basic information on how to get started with Baum is in the [project's READM
 
 ## Examples / How Tos
 
-* [Example: Product <-> Categories relationship](https://github.com/etrepat/baum/wiki/Example:-Product-----Categories-relationship)
+* [Example: Product <-> Categories relationship](https://github.com/etrepat/baum/wiki/Example:-Products-and-categories)
