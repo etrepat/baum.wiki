@@ -186,7 +186,7 @@ public function scopeCategorized($query, Category $category=null) {
 
   return $query->with('categories')
     ->join('products_categories', 'products_categories.product_id', '=', 'products.id')
-    ->whereIn('products_categories.category_id', $ids);
+    ->whereIn('products_categories.category_id', $categoryIds);
 }
 ```
 
