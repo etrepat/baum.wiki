@@ -14,4 +14,4 @@ The basic information on how to get started with Baum is in the [project's READM
 ## Gists / Functionality showcases
 
 * [Create Header from XML Defined Hierarchy](https://gist.github.com/garagesocial/32334d9af04dfc0112fd). Provided by [@maximerassi](https://github.com/maximerassi).
-* [Using Baum with stand-along Eloquent (Capsule) - Laravel 4.2](https://gist.github.com/etrepat/aa0ceb144d1175cdee5e).
+* Using Baum with stand-alone Eloquent (Capsule) - [Laravel 4.2.x](https://gist.github.com/etrepat/aa0ceb144d1175cdee5e)/[Laravel 5.0.x](https://gist.github.com/etrepat/90057c1f9f4e69b78191).
