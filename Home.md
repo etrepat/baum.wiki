@@ -9,3 +9,4 @@ The basic information on how to get started with Baum is in the [project's READM
 ## Examples / How Tos
 
 * [Example: Products and categories](https://github.com/etrepat/baum/wiki/Example:-Products-and-categories)
+* [Example: Presenting a Hierarchy](https://github.com/etrepat/baum/wiki/Example:-Presenting-a-hierarchy)
