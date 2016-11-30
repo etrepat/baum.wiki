@@ -6,10 +6,13 @@ For example let's use the following rendering helper, which obviously can be ext
 
 ```php
 function renderNode($node) {
+
+  $html = '<ul>';
+
   if( $node->isLeaf() ) {
-    return '<li>' . $node->name . '</li>';
+    $html .= '<li>' . $node->name . '</li>';
   } else {
-    $html = '<li>' . $node->name;
+    $html .= '<li>' . $node->name;
 
     $html .= '<ul>';
         
@@ -20,6 +23,8 @@ function renderNode($node) {
 
     $html .= '</li>';
   }
+
+  $html .= '</ul>';
 
   return $html;
 }
