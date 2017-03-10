@@ -138,7 +138,7 @@ $product->categories()->attach($category);
 Similarly, to de-associate (detach) a product from a category:
 
 ```php
-$product->categorieS()->detach($category);
+$product->categories()->detach($category);
 ```
 
 If we wanted to attach several products to a particular category at once we
